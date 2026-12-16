@@ -839,6 +839,8 @@ export default function AreasHero() {
             "
           >
 
+            {/* local Insight  */}
+
             <span>
               Local Insight
             </span>
